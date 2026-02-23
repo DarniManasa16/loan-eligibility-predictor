@@ -6,7 +6,7 @@ A Machine Learning–based web application that predicts whether a loan applicat
 
 ## 🚀 Live Demo
 
-🔗 (Add your deployed Render link here after deployment)
+🔗 https://loan-eligibility-predictor-8ygh.onrender.com
 
 ---
 
